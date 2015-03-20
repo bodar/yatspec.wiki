@@ -29,7 +29,7 @@ Html output:
 
 If you opened the HTML file you would see:
 
-![yatspec.png](yatspec.png)
+![/yatspec.png](/yatspec.png)
 
 So lets quickly explain what has happened:
 
